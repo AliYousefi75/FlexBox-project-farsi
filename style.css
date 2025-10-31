@@ -38,7 +38,10 @@ p{
     font-size: 1.2rem;
 }
 
-/* image nazashtam */
+img{
+    width: 100%;
+    height: auto;
+}
 
 .row{
     display: flex;
@@ -123,4 +126,21 @@ input[type=submit]{
 input::placeholder{
     color:#ccc ;
     font-size: 1.3rem;
+}
+
+/* about section */
+.about-right,
+.about-middle,
+.about-left{
+    flex-basis: 30%;
+    padding: 1.6rem;
+}
+.btn{
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-block;
 }
