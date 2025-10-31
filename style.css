@@ -57,34 +57,31 @@ header{
     height: 100vh;
     background: linear-gradient(rgba(0,0,0,0.9),rgba(0,0,0,0.6)),url(./src/bg.png);
     background-repeat: no-repeat;
-    background-size: cover;
     background-position: center;
+    background-size: cover;
     color: whitesmoke;
 }
 .logo h1{
-    font-size: 2rem;
-    color: #4CAF50;
     margin: 0;
+    color: #4CAF50;
+    font-size: 2rem;
+    order: 0;
 }
 nav{
-    padding: 2% 8%;
     display: flex;
     justify-content: space-between;
-}
-nav box-icon{
-    order: -2;
-    display: none;
+    padding: 2% 8%;
 }
 nav ul{
-    order: -1;
     list-style-type: none;
+    order: 1;
 }
 nav ul li{
     display: inline-block;
-    margin-left: 2.5rem;
-
+    margin-left:2.5rem ;
 }
-nav ul li a:hover{
-    color: #4CAF50;
-    transition: 0.5s ease-in-out;
+
+nav box-icon{
+    display: none;
+    order: -1;
 }
