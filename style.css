@@ -74,7 +74,7 @@ nav{
 }
 nav ul{
     list-style-type: none;
-    order: 1;
+    order: -1;
 }
 nav ul li{
     display: inline-block;
