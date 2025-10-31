@@ -1,0 +1,90 @@
+@font-face {
+    font-family: myYekan;
+    src: url(./src/Yekan.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+body{
+    font-family: 'myYekan',sans-serif;
+    direction: rtl;
+    text-align: right;
+    color: #333;
+}
+a{
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: whitesmoke;
+}
+h1,h2,p{
+    margin: 1rem 0;
+}
+h1{
+    font-weight: 700;
+    font-size: 2rem;
+}
+h2{
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+p{
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+/* image nazashtam */
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    align-items: center;
+    margin: auto;
+}
+
+section{
+    padding: 100px 0;
+}
+
+/* hero section */
+header{
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.9),rgba(0,0,0,0.6)),url(./src/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: whitesmoke;
+}
+.logo h1{
+    font-size: 2rem;
+    color: #4CAF50;
+    margin: 0;
+}
+nav{
+    padding: 2% 8%;
+    display: flex;
+    justify-content: space-between;
+}
+nav box-icon{
+    order: -2;
+    display: none;
+}
+nav ul{
+    order: -1;
+    list-style-type: none;
+}
+nav ul li{
+    display: inline-block;
+    margin-left: 2.5rem;
+
+}
+nav ul li a:hover{
+    color: #4CAF50;
+    transition: 0.5s ease-in-out;
+}
